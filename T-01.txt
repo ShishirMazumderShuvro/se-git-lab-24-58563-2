@@ -1,0 +1,9 @@
+T-01: Pay my vehicle tax online
+
+User Story:
+As a vehicle owner, I want to pay my vehicle tax online
+so that I can complete my tax payment without visiting the BRTA office.
+
+Acceptance Criteria:
+1. Tax and payment details will show.
+2. The payment is processed securely, and the payment status and receipt are shown.
